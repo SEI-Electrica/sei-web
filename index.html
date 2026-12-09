@@ -58,7 +58,7 @@ nav.menu a:hover{color:var(--orange-dk)}
 nav.menu a.btn{color:var(--navy);font-size:16px;padding:10px 18px;min-height:44px}
 
 /* hero */
-.hero{background:linear-gradient(100deg,rgba(15,26,49,.96) 0%,rgba(20,33,61,.88) 45%,rgba(20,33,61,.62) 100%),url("img/tablero_ilustrativo.jpg") center 30%/cover no-repeat;color:#fff}
+.hero{background:linear-gradient(100deg,rgba(15,26,49,.96) 0%,rgba(20,33,61,.88) 45%,rgba(20,33,61,.62) 100%),url("img/sei_tablero_interior_terminado.jpg") center 35%/cover no-repeat;color:#fff}
 .hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center;padding-top:88px;padding-bottom:88px}
 .hero h1{font-weight:800;font-size:clamp(40px,5.5vw,68px);line-height:1}
 .hero p{margin:0;font-size:clamp(17px,1.8vw,19px);line-height:1.6;color:#C9D1E3}
@@ -209,7 +209,7 @@ footer a{color:#C9D1E3}
 @keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 @media (max-width:600px){.wa-float span{display:none}.wa-float{right:16px;bottom:16px}
   header.main .wrap{padding-top:10px;padding-bottom:10px;gap:10px}
-  .hero{background:linear-gradient(180deg,rgba(15,26,49,.93),rgba(20,33,61,.82)),url("img/tablero_ilustrativo.jpg") center/cover no-repeat}
+  .hero{background:linear-gradient(180deg,rgba(15,26,49,.93),rgba(20,33,61,.82)),url("img/sei_tablero_interior_terminado.jpg") center/cover no-repeat}
   .hero .wrap{padding-top:40px;padding-bottom:40px;gap:32px}
   .spec{background:#fff;border-color:var(--border);color:var(--navy);padding:22px;backdrop-filter:none}
   .spec .eyebrow.light{color:var(--orange-dk)}
@@ -370,7 +370,7 @@ footer a{color:#C9D1E3}
       <div class="group-head reveal"><span class="num">02</span><h3>Control eléctrico y protecciones</h3></div>
       <div class="cards two">
         <article class="card ctrl reveal">
-          <div class="photo"><img src="img/tablero_ilustrativo.jpg" alt="Tablero de distribución y control con cableado peinado y circuitos etiquetados" loading="lazy"></div>
+          <div class="photo"><img src="img/sei_tablero_control_frente.jpg" alt="Tablero de control con controladores de temperatura y amperímetros en la puerta" loading="lazy"></div>
           <div class="bar"></div>
           <div class="body">
             <h4>Tableros de distribución y control</h4>
@@ -495,7 +495,7 @@ footer a{color:#C9D1E3}
       <h2>Trabajos realizados</h2>
     </div>
     <div class="viewer reveal">
-      <div class="big"><img id="g-img" src="img/conduit_cobertizo.jpg" alt=""></div>
+      <div class="big"><img id="g-img" src="img/sei_tablero_control_frente.jpg" alt=""></div>
       <div style="display:flex;flex-direction:column;gap:12px">
         <div class="eyebrow" id="g-tag" style="font-size:14px;letter-spacing:2px"></div>
         <h3 id="g-title"></h3>
@@ -647,6 +647,11 @@ var EMAIL = 'contacto@seielectrica.com.mx';
 
   // Galería
   var gal = [
+    { img: 'sei_tablero_control_frente.jpg', tag: 'CONTROL Y PROTECCIONES', title: 'Tablero de control de temperatura', desc: 'Puerta con 8 controladores de temperatura y amperímetros analógicos para supervisar cada circuito.' },
+    { img: 'sei_tablero_interior_terminado.jpg', tag: 'DISTRIBUCIÓN Y TABLEROS', title: 'Interior de tablero de control', desc: 'Interruptores termomagnéticos por circuito, relevadores de estado sólido con disipador y tablillas en riel DIN, con canaleta ranurada.' },
+    { img: 'sei_cableado_puerta_controladores.jpg', tag: 'CONTROL Y PROTECCIONES', title: 'Cableado de controladores', desc: 'Cableado de la puerta con terminales, espiral y cinchos, peinado hacia el gabinete.' },
+    { img: 'sei_detalle_distribucion.jpg', tag: 'DISTRIBUCIÓN Y TABLEROS', title: 'Bloque de distribución', desc: 'Bloque de distribución con cubierta de protección y conductores con terminal tipo puntera.' },
+    { img: 'sei_armado_placa.jpg', tag: 'CONTROL Y PROTECCIONES', title: 'Armado de placa en taller', desc: 'Montaje de interruptores, relevadores, canaleta y riel DIN sobre la placa antes de cablear.' },
     { img: 'conduit_cobertizo.jpg', tag: 'FUERZA Y CANALIZACIÓN', title: 'Canalización en conduit exterior', desc: 'Recorridos paralelos de tubería conduit bajo cubierta metálica, con soportería y abrazaderas.' },
     { img: 'conduit_charola.jpg', tag: 'FUERZA Y CANALIZACIÓN', title: 'Canalización en conduit y charola', desc: 'Tubería conduit con curvas en techo de nave, junto a charola de cableado.' },
     { img: 'alarma_boton.jpg', tag: 'CONTROL Y PROTECCIONES', title: 'Alarma de cámara de refrigeración', desc: 'Instalación y prueba de botón de alarma en el acceso de una cámara de refrigeración.' },
