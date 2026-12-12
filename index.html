@@ -9,6 +9,18 @@
   gtag('js', new Date());
   gtag('config', 'AW-18555074922');
 </script>
+<!-- Conversión Google Ads: Click en WhatsApp (cuenta cualquier enlace que abra WhatsApp) -->
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (a && /wa\.me|api\.whatsapp\.com|web\.whatsapp\.com/i.test(a.href || '')) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18555074922/Hd5kCJWR_8odEOry349F',
+        'transport_type': 'beacon'
+      });
+    }
+  }, true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SEI Eléctrica y Control | Instalaciones eléctricas industriales en baja tensión</title>
